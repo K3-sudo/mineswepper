@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>扫雷 - Minesweeper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💣 扫雷 Minesweeper</h1>
+        </header>
+
+        <div class="game-panel">
+            <div class="info-bar">
+                <div class="info-item">
+                    <span class="info-label">💣</span>
+                    <span class="info-value" id="mine-count">10</span>
+                </div>
+                <div class="info-item">
+                    <button class="restart-btn" id="restart-btn" title="重新开始">
+                        <span class="face-icon" id="face-icon">😊</span>
+                    </button>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">⏱️</span>
+                    <span class="info-value" id="timer">000</span>
+                </div>
+            </div>
+
+            <div class="difficulty-selector">
+                <button class="diff-btn active" data-difficulty="easy">简单 9×9</button>
+                <button class="diff-btn" data-difficulty="medium">中等 16×16</button>
+                <button class="diff-btn" data-difficulty="hard">困难 16×30</button>
+            </div>
+
+            <div class="board-wrapper">
+                <div class="board" id="board"></div>
+            </div>
+
+            <div class="game-status" id="game-status"></div>
+        </div>
+
+        <div class="instructions">
+            <h3>操作说明</h3>
+            <ul>
+                <li><strong>左键点击</strong>：翻开格子</li>
+                <li><strong>右键点击</strong>：标记/取消旗子 🚩</li>
+                <li><strong>双击</strong>：快速翻开周围格子（数字匹配时）</li>
+                <li>数字表示周围 8 格中有几颗地雷</li>
+                <li>翻开所有非雷格子即可获胜！</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>Made with ❤️ | 扫雷小游戏</p>
+    </footer>
+
+    <script src="game.js"></script>
+</body>
+</html>
